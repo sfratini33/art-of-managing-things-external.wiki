@@ -1,5 +1,3 @@
-# Welcome to the Art of Managing Things wiki!
-
 The following is a list of my books. The electronic versions (in pdf) are available for free. If you want a hard copy, you can purchase the paperback version from Amazon (as listed below). 
 
 1. The Art of Managing Things, self-published on Amazon, January 2019 (2nd edition), March 2018 (1st edition)
