@@ -3,7 +3,7 @@
 This is the Wiki page for Stephen Fratini. 
 
 Contact Info:
-* LinkedIn: https://www.linkedin.com/in/stephenfratini/. 
+* LinkedIn: https://www.linkedin.com/in/stephenfratini/
 * Email: [sfratini@outlook.com](mailto:sfratini@outlook.com)
 
 Electronic copies of my books and links to paperback copies for purchase can be found at [My Books](https://github.com/sfratini33/art-of-managing-things-external/wiki/My-Books). 
