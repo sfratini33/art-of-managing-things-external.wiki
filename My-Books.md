@@ -20,3 +20,5 @@ The following is a list of my books. The electronic versions (in pdf) are availa
 * [Paperback](https://www.amazon.com/dp/B0CM1HCQR7) (for purchase), [Electronic](https://github.com/sfratini33/art-of-managing-things-external/blob/master/free_books/MathVig-II.pdf) (free) 
 10. Shape Up and Solve It!: Learn Geometry Through Puzzles, self-published on Amazon, January 2024. 
 * [Paperback](https://www.amazon.com/dp/B0CRS7DRWF) (for purchase), [Electronic](https://github.com/sfratini33/art-of-managing-things-external/blob/master/free_books/Geometry_Puzzles.pdf) (free)
+11. Mathematical Vignettes - Volume III: Non-Euclidean Geometry, Topology and Complex Analysis, August 2024.
+* [Paperback](https://www.amazon.com/dp/B0DFGW54RY) (for purchase), [Electronic](https://github.com/sfratini33/art-of-managing-things-external/blob/master/free_books/MathVig-III.pdf) (free)
